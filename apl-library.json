@@ -1,20 +1,20 @@
 {
-  "name": "python_didl_lite",
-  "package": "python-didl-lite",
-  "version": "1.0.0",
-  "title": "مكتبة python_didl_lite — مكتبة didl_lite للغة APL للغة APL",
-  "description": "مكتبة didl_lite للغة APL. كلمات عربية للغة APL تلف حزمة didl_lite.",
-  "entry": "python_didl_lite_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "python-didl-lite"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "python_didl_lite"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-python_didl_lite"
+ "name": "python_didl_lite",
+ "package": "python-didl-lite",
+ "version": "1.0.0",
+ "title": "مكتبة python_didl_lite للغة APL",
+ "description": "مكتبة didl_lite للغة APL. كلمات عربية للغة APL تلف حزمة didl_lite.",
+ "entry": "python_didl_lite_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "python-didl-lite"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "python_didl_lite"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-python_didl_lite"
 }
