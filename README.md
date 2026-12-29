@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة python_didl_lite للغة APL
 
 مكتبة didl_lite للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `didl_lite`.
